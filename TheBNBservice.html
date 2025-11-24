@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TheBNBservice – Airbnb Co-Hosting</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: #222;
+      line-height: 1.6;
+      background: #f8f8f8;
+    }
+    header {
+      background: url('https://images.unsplash.com/photo-1505691723518-36a5ac3be353?auto=format&fit=crop&w=1600&q=80')
+        center/cover no-repeat;
+      height: 80vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+      padding: 20px;
+    }
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+      text-shadow: 0 3px 8px rgba(0,0,0,0.4);
+    }
+    header p {
+      font-size: 1.3rem;
+      max-width: 600px;
+    }
+
+    nav {
+      background: white;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      z-index: 20;
+    }
+    nav .logo {
+      font-weight: bold;
+      font-size: 1.5rem;
+    }
+    nav a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: #333;
+      font-weight: 600;
+    }
+
+    section {
+      padding: 60px 25px;
+      margin: auto;
+      max-width: 1100px;
+    }
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+      margin-top: 30px;
+    }
+    .service-card {
+      background: white;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    }
+    .service-card h3 {
+      margin-top: 0;
+      margin-bottom: 10px;
+    }
+
+    .cta {
+      background: #ffffff;
+      padding: 50px;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      text-align: center;
+      margin-top: 40px;
+    }
+    .cta button {
+      background: black;
+      color: white;
+      padding: 12px 28px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 1rem;
+    }
+
+    footer {
+      background: #111;
+      color: white;
+      text-align: center;
+      padding: 20px 10px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="logo">TheBNBservice</div>
+    <div>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <header>
+    <div>
+      <h1>Your Airbnb, Fully Managed</h1>
+      <p>We help hosts earn more, stress less, and deliver 5-star guest experiences — without lifting a finger.</p>
+    </div>
+  </header>
+
+  <section id="about">
+    <h2>About TheBNBservice</h2>
+    <p>
+      TheBNBservice specializes in Airbnb and short-term rental co-hosting. We handle
+      everything from guest communication to cleaning coordination, check-ins, pricing, and
+      listing optimization — so you enjoy hands-free passive income.
+    </p>
+  </section>
+
+  <section id="services">
+    <h2>Our Services</h2>
+
+    <div class="services">
+      <div class="service-card">
+        <h3>Guest Communication</h3>
+        <p>24/7 messaging, inquiries, support, and guest satisfaction management.</p>
+      </div>
+
+      <div class="service-card">
+        <h3>Cleaning & Turnover Management</h3>
+        <p>Reliable cleaners, hotel-standard turnovers, supply restocking, and inspection.</p>
+      </div>
+
+      <div class="service-card">
+        <h3>Check-ins & Coordination</h3>
+        <p>Smart lock setup, key exchange, and seamless guest arrival experiences.</p>
+      </div>
+
+      <div class="service-card">
+        <h3>Revenue Optimization</h3>
+        <p>Dynamic pricing strategies to maximize your monthly Airbnb income.</p>
+      </div>
+
+      <div class="service-card">
+        <h3>Listing Setup & Optimization</h3>
+        <p>Professional descriptions, photo guidance, and keyword-rich listing upgrades.</p>
+      </div>
+
+      <div class="service-card">
+        <h3>Full Co-Hosting Management</h3>
+        <p>End-to-end management for host convenience and predictable earnings.</p>
+      </div>
+    </div>
+
+    <div class="cta" id="contact">
+      <h2>Ready to Earn More From Your Airbnb?</h2>
+      <p>Let us manage your property so you can enjoy stress-free hosting.</p>
+      <button>Contact Us</button>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 TheBNBservice — Airbnb Co-Hosting & Management</p>
+  </footer>
+</body>
+</html>
